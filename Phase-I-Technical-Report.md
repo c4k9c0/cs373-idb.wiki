@@ -23,6 +23,11 @@ We used the Representational State Transfer (REST) approach for defining our API
 ##Tools
 ###Front-end
 
+####Angular
+
 ###Back-end
+####Flask
+####Docker
+####RackSpace
 
 ###Embedding Media Services
