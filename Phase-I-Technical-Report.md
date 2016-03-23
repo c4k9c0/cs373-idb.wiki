@@ -2,7 +2,8 @@
 Jena Cameron, Charlie Cox, Hunter DeGroot, Andy Medina, Gabriel Moriera
 
 ## Introduction
-Crime rates for NFL players is lower than the average for men ages 20-29. Despite that fact, there is always a news story about a NFL star turned criminal, which can make it seem like NFL players are more likely to break the law. Our project aims to inform you on the actual statistics of crime committed by NFL players. When looking into your favorite team, you'll be able to see...[example use case] The three pillars for the project are crimes, teams, and players.
+Crime rates for NFL players is lower than the average for men ages 20-29. Despite that fact, there is always a news story about a NFL star turned criminal, which can make it seem like NFL players are more likely to break the law. Our project aims to inform you on the actual statistics of crime committed by NFL players. When looking into your favorite team, you'll be able to [EXAMPLE - a pie chart of the type of crimes committed by players in that team.] The three pillars for the project are crimes, teams, and players.   
+View our page [here](http://nflarrests.me/#/).   
 
 ##Design
 
@@ -85,14 +86,36 @@ nflCsApp.config(['$routeProvider',
   }]);
 ```
 
-#####Views/
+#####Views/Controllers
+All of the views have a navigation bar at the top allowing the user to easily switch between our pillars, about page, landing home page, and our splash page.     
+**Players View ```players.html```   
+The purpose of the Players page is to t
 
+**Single Player View ```single_player.html```   
+
+About View ```about.html```   
+
+**Crimes View ```crimes.html```   
+
+**Single Crime View```single_crime.html```   
+
+**Teams Views ```teams.html```   
+
+**Single Team View ```single_team.html```   
+
+Splash View ```splash.html```   
+
+**These views controllers are located in the ```Controller.js``` file. The ones without this annotation did not need controllers since there was no data needed to be rendered.
 ####Bootstrap
+
 ####JQuery Data table
+
 ###Back-end
 
 ####Flask
+
 ####Docker
+
 ####RackSpace
 
 ###Embedding Media Services
@@ -102,3 +125,69 @@ nflCsApp.config(['$routeProvider',
 [Can Stock Photo](http://cdn.xl.thumbs.canstockphoto.com/canstock23413019.jpg)
 ####Chart Graphics
 [High Charts](Highcharts.com)
+
+###Hosting
+####Setting up the Rackspace server
+We are using Carina by Rackspace to host our containerized python application. The process was simple as we spun up a Docker Swarm cluster via the Carina UI and then download the cluster credentials. The following commands are given assuming you're in a linux environment.
+
+1. The Carina UI can be found by logging into an account here https://app.getcarina.com/app/login.
+
+2. We then configure the client to connect to our cluster
+```
+$ cd Downloads/mycluster
+$ mkdir -p $HOME/bin
+$ mv docker-1.9.0 $HOME/bin/docker
+$ chmod u+x $HOME/bin/docker
+$ export PATH=$HOME/bin:$PATH
+$ if [ -f ~/.bash_profile ]; then echo 'export PATH=$HOME/bin:$PATH' >> $HOME/.bash_profile; fi
+$ source docker.env
+```
+
+3. If the cluster was connected successfully, the following command should give you a similar output
+```
+$ docker info
+Containers: 3
+Images: 2
+Role: primary
+Strategy: spread
+Filters: affinity, health, constraint, port, dependency
+Nodes: 1
+ 57d513b9-ed36-487d-8415-4ac65b6d41a8-n1: 104.130.0.124:42376
+  └ Containers: 3
+  └ Reserved CPUs: 0 / 12
+  └ Reserved Memory: 0 B / 4.2 GiB
+  └ Labels: executiondriver=native-0.2, kernelversion=3.18.21-1-rackos, operatingsystem=Debian GNU/Linux 7 (wheezy) (containerized), storagedriver=aufs
+CPUs: 12
+Total Memory: 4.2 GiB
+Name: 3e867f7a955f
+```
+
+4. After the cluster is configured, we can build and push any images from docker hub repo. The docker hub repo is specified in the ```docker-compose.yml``` file. 
+
+```$ docker login``` can be used to log into your docker hub account.
+
+5. Declare your images
+```$ declare -a images=(app db lb)```
+
+6. Build and push your images to your docker repo, assuming your docker hub username has been saved into a env var called DOCKER_HUB_USERNAME
+```
+$ for image in "${images[@]}" ; do
+    IMAGE_NAME=pythonwebapp_${image}
+    docker build -t ${DOCKER_HUB_USERNAME}/${IMAGE_NAME} ${image}
+    docker push ${DOCKER_HUB_USERNAME}/${IMAGE_NAME}
+  done
+```
+
+7. Finally run the application 
+```
+$ docker-compose up
+```
+8. We sometimes ran into issue here after rebuilding the app for updates. These were solved by:
+
+a. killing the old app before running it or initializing a database.
+
+```$ docker kill <old_app_name>```
+
+b.  make it visible by connecting to port 80
+
+```$ docker port pythonwebapp_lb 80```
