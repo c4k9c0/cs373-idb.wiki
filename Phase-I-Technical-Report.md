@@ -3,6 +3,7 @@ Jena Cameron, Charlie Cox, Hunter DeGroot, Andy Medina, Gabriel Moriera
 
 ## Introduction
 Crime rates for NFL players is lower than the average for men ages 20-29. Despite that fact, there is always a news story about a NFL star turned criminal, which can make it seem like NFL players are more likely to break the law. Our project aims to inform you on the actual statistics of crime committed by NFL players. When looking into your favorite team, you'll be able to [EXAMPLE - a pie chart of the type of crimes committed by players in that team.] The three pillars for the project are crimes, teams, and players.     
+
 View our page [here](http://nflarrests.me/#/).   
 
 ##Design
