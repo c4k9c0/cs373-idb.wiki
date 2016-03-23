@@ -9,7 +9,7 @@ View our page [here](http://nflarrests.me/#/).
 ##Design
 
 ###Data Scraping
-All of our data was pulled from the [NFL Arrest API's](http://nflarrest.com/api/) endpoints. Data was collected into two JSONs, one representing Players, one representing Crimes. In order to collect data on crimes we searched all the crimes that were related to a specific team. We used this [NFL Team Arrest endpoint](http://nflarrest.com/api/v1/team/arrests/). We added the player’s name as the key to the JSON. The value is an array of objects that represent the crimes that player has committed. 
+The first step we took was to mine the data. All of our data was pulled from the [NFL Arrest API's](http://nflarrest.com/api/) endpoints. Data was collected into two JSONs, one representing Players, one representing Crimes. In order to collect data on crimes we searched all the crimes that were related to a specific team. We used this [NFL Team Arrest endpoint](http://nflarrest.com/api/v1/team/arrests/). We added the player’s name as the key to the JSON. The value is an array of objects that represent the crimes that player has committed. 
 ```
 {
     "Lance Louis":{"Last_Arrest": "2009-10-13","id": 318,"Name": "Lance Louis","Pos": "OT","First_Name": "Lance","Team": "CHI","Last_Name": "Louis","Num_Arrests": "1"},
