@@ -6,8 +6,26 @@ Crime rates for NFL players is lower than the average for men ages 20-29. Despit
 
 ##Design
 
+###Data Scraping
+All of our data was pulled from the [NFL Arrest API's](http://nflarrest.com/api/) endpoints. Data was collected into two JSONs, one representing Players, one representing Crimes. In order to collect data on crimes we searched all the crimes that were related to a specific team. We used this [NFL Team Arrest endpoint](http://nflarrest.com/api/v1/team/arrests/). We added the player’s name as the key to the JSON. The value is an array of objects that represent the crimes that player has committed. 
+```
+{
+    "Lance Louis":{"Last_Arrest": "2009-10-13","id": 318,"Name": "Lance Louis","Pos": "OT","First_Name": "Lance","Team": "CHI","Last_Name": "Louis","Num_Arrests": "1"},
+    "Jeremy Newberry":{"Last_Arrest": "2002-05-24","id": 31,"Name": "Jeremy Newberry","Pos": "C","First_Name": "Jeremy","Team": "SF","Last_Name": "Newberry","Num_Arrests": "1"},
+    "Jammal Brown":{"Last_Arrest": "2006-06-22","id": 445,"Name": "Jammal Brown","Pos": "OT","First_Name": "Jammal","Team": "NO","Last_Name": "Brown","Num_Arrests": "1"}
+    ...
+}
+```
+In order to collect data on players we searched by the player name. We used [NFL player endpoint](http://nflarrest.com/api/v1/player/search/). 
+ to get the last arrest date, we searched to JSON we created above, then compared arrest dates for a specific player. 
+```
+{
+    "Lance Louis":{"Last_Arrest": "2009-10-13","id": 318,"Name": "Lance Louis","Pos": "OT","First_Name": "Lance","Team": "CHI","Last_Name": "Louis","Num_Arrests": "1"}
+}
+```
+
 ###RESTful API
-We used the Representational State Transfer (REST) approach for defining our API calls. Our API on [NFL Arrests](http://docs.nflarrests.apiary.io/#reference) is restricted to GET requests using HTTP requests. The following are the requests that can be made. 
+Our API is documented in depth [here](http://docs.nflarrests.apiary.io/#reference). We divided our API to serve each of our 3 pillars of content: Players, Crimes, and Teams. (Link these to model page) Each pillar has two endpoints. One endpoint serves a JSON that hold all the tuples for a pillar. The other endpoint allows the user of the API to search each of our 
 
 | API Call                         | Returns                          |
 |:---------------------------------|:----------------------------------------|
@@ -24,10 +42,18 @@ We used the Representational State Transfer (REST) approach for defining our API
 ###Front-end
 
 ####Angular
-
+####Bootstrap
+####JQuery Data table
 ###Back-end
+
 ####Flask
 ####Docker
 ####RackSpace
 
 ###Embedding Media Services
+####NFL Team Logos
+[Sports Logos](http://www.sportslogos.net/teams/list_by_league/7)
+####Inmate Clipart
+[Can Stock Photo](http://cdn.xl.thumbs.canstockphoto.com/canstock23413019.jpg)
+####Chart Graphics
+[High Charts](Highcharts.com)
