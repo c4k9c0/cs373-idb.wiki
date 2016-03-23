@@ -17,8 +17,7 @@ All of our data was pulled from the [NFL Arrest API's](http://nflarrest.com/api/
     ...
 }
 ```
-In order to collect data on players we searched by the player name. We used [NFL player endpoint](http://nflarrest.com/api/v1/player/search/). 
-- to get the last arrest date, we searched to JSON we created above, then compared arrest dates for a specific player. 
+In order to collect data on players we searched by the player name. We used [NFL player endpoint](http://nflarrest.com/api/v1/player/search/). To get the last arrest date, we searched to JSON we created above, then compared arrest dates for a specific player. 
 
 ```
 {
