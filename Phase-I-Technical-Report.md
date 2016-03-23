@@ -17,8 +17,8 @@ All of our data was pulled from the [NFL Arrest API's](http://nflarrest.com/api/
     ...
 }
 ```
-
-Our API is documented in depth [here](http://nflarrest.com/api/v1/player/search/). We divided our API to serve each of our three pillars of content: Players, Crimes, and Teams. Each pillar has two endpoints. One endpoint serves a JSON that contains all the tuples for a pillar. The other endpoint allows the user of the API to restrict the tuples in the JSON based on the tuple’s name attribute. In addition to the two common endpoints, Crimes has two additional endpoints. They allow a user to group crimes by player name and team name. Below is a quick overview of our API.
+In order to collect data on players we searched by the player name. We used [NFL player endpoint](http://nflarrest.com/api/v1/player/search/). 
+- to get the last arrest date, we searched to JSON we created above, then compared arrest dates for a specific player. 
 
 ```
 {
