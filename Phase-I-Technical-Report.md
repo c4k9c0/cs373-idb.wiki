@@ -87,9 +87,10 @@ nflCsApp.config(['$routeProvider',
 ```
 
 #####Views/Controllers
-All of the views have a navigation bar at the top allowing the user to easily switch between our pillars, about page, landing home page, and our splash page.     
+All of the views have a navigation bar at the top allowing the user to easily switch between our pillars, about page, landing home page, and our splash page. These pages are all accessible no matter what page the user is on.
+     
 **Players View ```players.html```   
-The purpose of the Players page is to t
+The purpose of the Players page is to display all of the players that have committed since 2000. The table by default shows the first 10 entries, but can change to increments of 25, 50, or 100 entries per page. It allows you to sort by team, position, number of arrests, or date of the last arrests. The search bar is available to search by any one of the listed categories. For example, one could search MIN (Minnesota) and all players that have committed a crime that are on team MIN will be displayed. 
 
 **Single Player View ```single_player.html```   
 
@@ -105,7 +106,8 @@ About View ```about.html```
 
 Splash View ```splash.html```   
 
-**These views controllers are located in the ```Controller.js``` file. The ones without this annotation did not need controllers since there was no data needed to be rendered.
+**These views controllers are located in the ```Controller.js``` file. The ones without this annotation did not need controllers since there was no dynamic data behind the page needed to be rendered.
+
 ####Bootstrap
 
 ####JQuery Data table
@@ -116,7 +118,6 @@ Splash View ```splash.html```
 
 ####Docker
 
-####RackSpace
 
 ###Embedding Media Services
 ####NFL Team Logos
@@ -130,9 +131,9 @@ Splash View ```splash.html```
 ####Setting up the Rackspace server
 We are using Carina by Rackspace to host our containerized python application. The process was simple as we spun up a Docker Swarm cluster via the Carina UI and then download the cluster credentials. The following commands are given assuming you're in a linux environment.
 
-1. The Carina UI can be found by logging into an account here https://app.getcarina.com/app/login.
+The Carina UI can be found by logging into an account here https://app.getcarina.com/app/login.
 
-2. We then configure the client to connect to our cluster
+We then configure the client to connect to our cluster
 ```
 $ cd Downloads/mycluster
 $ mkdir -p $HOME/bin
@@ -143,7 +144,7 @@ $ if [ -f ~/.bash_profile ]; then echo 'export PATH=$HOME/bin:$PATH' >> $HOME/.b
 $ source docker.env
 ```
 
-3. If the cluster was connected successfully, the following command should give you a similar output
+If the cluster was connected successfully, the following command should give you a similar output
 ```
 $ docker info
 Containers: 3
@@ -161,15 +162,14 @@ CPUs: 12
 Total Memory: 4.2 GiB
 Name: 3e867f7a955f
 ```
-
-4. After the cluster is configured, we can build and push any images from docker hub repo. The docker hub repo is specified in the ```docker-compose.yml``` file. 
+After the cluster is configured, we can build and push any images from docker hub repo. The docker hub repo is specified in the ```docker-compose.yml``` file. 
 
 ```$ docker login``` can be used to log into your docker hub account.
 
-5. Declare your images
+Declare your images
 ```$ declare -a images=(app db lb)```
 
-6. Build and push your images to your docker repo, assuming your docker hub username has been saved into a env var called DOCKER_HUB_USERNAME
+Build and push your images to your docker repo, assuming your docker hub username has been saved into a env var called DOCKER_HUB_USERNAME
 ```
 $ for image in "${images[@]}" ; do
     IMAGE_NAME=pythonwebapp_${image}
@@ -178,16 +178,14 @@ $ for image in "${images[@]}" ; do
   done
 ```
 
-7. Finally run the application 
+Finally run the application 
 ```
 $ docker-compose up
 ```
-8. We sometimes ran into issue here after rebuilding the app for updates. These were solved by:
+We sometimes ran into issue here after rebuilding the app for updates. These were solved by:
 
-a. killing the old app before running it or initializing a database.
-
+killing the old app before running it or initializing a database.
 ```$ docker kill <old_app_name>```
 
-b.  make it visible by connecting to port 80
-
+make it visible by connecting to port 80x
 ```$ docker port pythonwebapp_lb 80```
