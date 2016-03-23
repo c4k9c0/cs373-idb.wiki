@@ -112,7 +112,7 @@ We used bootstrap's framework to build the skeleton of our website. It came with
    
    
 ####JQuery Data table
-We used the JQuery Data table to render the tables that displayed the information about the players, teams, or crimes. This worked well because it had built in sorting for each column as well as built in searching.
+We used this to render our tables for our Players, Teams, and Crimes pages. JQ Data Tables is an easy-to-use, dynamic table that is easy to setup and use. You feed the table’s data property with an array of arrays of the data for each row and the table is automatically made. You can also define column properties to create links out of each member of the column or make the column sortable. The table comes with sorting, filtering, and view features. The data table works great with the bootstrap design and doesn’t interfere with the mobile compatability or scaling.
    
 ###Back-end
 
@@ -189,4 +189,4 @@ make it visible by connecting to port 80x
 ####Inmate Clipart
 [Can Stock Photo](http://cdn.xl.thumbs.canstockphoto.com/canstock23413019.jpg)
 ####Chart Graphics
-[High Charts](Highcharts.com)
+[High Charts](Highcharts.com) offers an open source pie graph that we use to display crime count metrics for each team. Like the JQ Data Table, this chart is dynamic and has a graph data property. You must format the data to be a dictionary with each category as a key. The values must be a dictionary with a name and a y value that is used to size each piece of the pie. Properties like colors, data labels, and legend properties are just some of the many options highcharts offers in the Highcharts pie graph. This pie graph doesn’t affect the compatability or functionality of the bootstrap scaling. The pie graph also trasitions well to the mobile platform, and the pie graph’s appearance does not differ from the desktop version.
