@@ -101,36 +101,27 @@ The purpose of the single crime view page is to present the data on all of the p
 The purpose of the Teams page is to display all of the teams with players that have committed crimes since 2000. The table by defualt shows the first 10 entries, but can change to increments of 25, 50, or 100 entries per page, There are row of teams and each have columns listing the team's **name**, **city**, **state**, **mascot**, **division**, and number of **championships**. These columns are all searchable by the search bar located at the top of the table. For example, one could search "NFC" and all of the teams in the NFC Division would be listed. Each team name is clickable and redirects to the specific team's page.
    
 ######\*\*Single Team View ```single_team.html```   
+The purpose of the single team view page is to present the data on all the teams that have players that have committed crimes since 2000. The team abbreviation is the title next to the team's NFL logo. Under this is listed the team city, state, mascot, division, and number of championships won. There is pie chart graphic displaying the crime category percentages for the team. There is also a table with rows of players names and the columns listing the player **name**, **position**, crime **category**, **encounter**, and **outcome**. All of the columns are searchable using the search bar located at the top of the table. For example, one could search "LB" and the table would render all the players who have committed a crime and played the LB (left back) position. The player and crime category are clickable and link to the respective pages.
    
 ######Splash View ```splash.html```   
 The purpose of the splash page is to have a landing page that is appealing and helps the user navigate to the rest of the site easily. There is an image of football players of various teams standing together. Under is our title, "NFL Crime Stats" with the subtitle, "The stats they don't show you in the game". The nav bar is visible at the top of the screen at all times.
    
    
 ####Bootstrap
-
+We used bootstrap's framework to build the skeleton of our website. It came with premade CSS and JS files that we used. It allowed us quickly create our website and get started on the back-end.
    
    
 ####JQuery Data table
-
+We used the JQuery Data table to render the tables that displayed the information about the players, teams, or crimes. This worked well because it had built in sorting for each column as well as built in searching.
+   
 ###Back-end
 
 ####Flask
+Flask was used exclusively to render the index.html.
 
----   
----   
 ####Docker
-
-
-###Embedding Media Services
-####NFL Team Logos
-[Sports Logos](http://www.sportslogos.net/teams/list_by_league/7)
-####Inmate Clipart
-[Can Stock Photo](http://cdn.xl.thumbs.canstockphoto.com/canstock23413019.jpg)
-####Chart Graphics
-[High Charts](Highcharts.com)
-
-###Hosting
-####Setting up the Rackspace server
+#####Hosting
+######Setting up the Rackspace server
 We are using Carina by Rackspace to host our containerized python application. The process was simple as we spun up a Docker Swarm cluster via the Carina UI and then download the cluster credentials. The following commands are given assuming you're in a linux environment.
 
 The Carina UI can be found by logging into an account here https://app.getcarina.com/app/login.
@@ -191,3 +182,11 @@ killing the old app before running it or initializing a database.
 
 make it visible by connecting to port 80x
 ```$ docker port pythonwebapp_lb 80```
+
+###Embedding Media Services
+####NFL Team Logos
+[Sports Logos](http://www.sportslogos.net/teams/list_by_league/7)
+####Inmate Clipart
+[Can Stock Photo](http://cdn.xl.thumbs.canstockphoto.com/canstock23413019.jpg)
+####Chart Graphics
+[High Charts](Highcharts.com)
