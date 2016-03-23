@@ -80,13 +80,26 @@ used Flask’s ```send_file() ``` method to load ```index.html```. Once Flask re
 All of the views have a navigation bar at the top allowing the user to easily switch between our pillars, about page, landing home page, and our splash page. These pages are all accessible no matter what page the user is on.
      
 **Players View ```players.html```   
-The purpose of the Players page is to display all of the players that have committed since 2000. The table by default shows the first 10 entries, but can change to increments of 25, 50, or 100 entries per page. It allows you to sort by team, position, number of arrests, or date of the last arrests. The search bar is available to search by any one of the listed categories. For example, one could search MIN (Minnesota) and all players that have committed a crime that are on team MIN will be displayed. 
+The purpose of the Players page is to display all of the players that have committed since 2000. The table by default shows the first 10 entries, but can change to increments of 25, 50, or 100 entries per page. There are rows of players and each have columns listing **Name**, **Team**, **Position**, **Arrest**, **Last Arrests**. All of the columns are searchable using the search bar located at the top of the table. For example, one could search "MIN" (Minnesota) and all players that have committed a crime that are on team MIN will be displayed. The Player and team name are clickable and will take you to the respective pages.
 
 **Single Player View ```single_player.html```   
+The purpose of the single player view page is to present the data on one specific NFL player that has committed a crime. The player's name is the title and their team logo is their picture. There are the columns listed in the Players View under the title as well. The player's crime information is displayed in a table format with the rows as the crimes and the columns listing the crime **category**, **date**, **encounter**, **description**, and **outcome**. All of the columns are searchable using the search bar located at the top of the table. For example, one could search "pleaded guilty" and the table would dynamically filter all the players whose outcome was that they pleaded guilty. The crime category is clickable and links to the Single Crime View.
 
 About View ```about.html```   
 
 **Crimes View ```crimes.html```   
+The purpose of the Crimes page is to display all of the types of crimes that have been committed by NFL players since 2000. The table by default shows the first 10 entries, but can change to increments of 25, 50, or 100 entries per page. There are rows of players and each have columns listing their **name**, their crime **category**, **position**, *date** of the crime, **encounter**, **description**, and **outcome**. These columns are all searchable by the search bar located at the top of the table. For example, one could search "Theft" and the NFL players whose crime was 
+Crimes --list
+Sorted by name
+Columns:
+Name
+Category
+Position
+Date
+Encounter
+Description
+Outcome
+Clickable: name or crime category
 
 **Single Crime View```single_crime.html```   
 
@@ -95,6 +108,9 @@ About View ```about.html```
 **Single Team View ```single_team.html```   
 
 Splash View ```splash.html```   
+The purpose of the splash page is to have a landing page that is appealing and helps the user navigate to the rest of the site easily. There is an image of football players of various teams standing together. Under is our title, "NFL Crime Stats" with the subtitle, "The stats they don't show you in the game". The nav bar is visible at the top of the screen at all times.
+__In mobile/small screen__: menu become three line symbol in top right corner and link to splash page available on the upper left as **'NFL Crime Stats'**
+
 
 **These views controllers are located in the ```Controller.js``` file. The ones without this annotation did not need controllers since there was no dynamic data behind the page needed to be rendered.
 
