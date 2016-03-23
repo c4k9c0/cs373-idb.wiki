@@ -46,45 +46,8 @@ Our API is documented in depth [here](http://docs.nflarrests.apiary.io/#referenc
 
 #####Routing
 
-```
-nflCsApp.config(['$routeProvider',
-  function($routeProvider) {
-    $routeProvider.
-      when('/players', {
-        templateUrl: 'templates/players.html',
-        controller: 'PlayersCtrl'
-      }).
-      when('/players/:playerName', {
-        templateUrl: 'templates/single_player.html',
-        controller: 'SinglePlayerCtrl'
-      }).
-      when('/about', {
-        templateUrl: 'templates/about.html'
-      }).
-      when('/crimes', {
-        templateUrl: 'templates/crimes.html',
-        controller: 'CrimeCtrl'
-      }).
-      when('/crimes/:crime', {
-        templateUrl: 'templates/single_crime.html',
-        controller: 'SingleCrimeCtrl'
-      }).
-      when('/teams', {
-        templateUrl: 'templates/teams.html',
-        controller: 'TeamCtrl'
-      }).
-      when('/teams/:teamAbrv', {
-        templateUrl: 'templates/single_team.html',
-        controller: 'SingleTeamCtrl'
-      }).
-      when('/', {
-        templateUrl: '/templates/splash.html'
-      }).
-      otherwise({
-        redirectTo: '/'
-      });
-  }]);
-```
+For our project we had to decide whether to use AngularJS or Flask to render templates. We 
+used Flask’s ```send_file() ``` method to load ```index.html```. Once Flask renders the initial page, AngularJS takes over. AngularJS allows us to create single page applications. We use the ```ng-view``` directive as a container to hold all the views a user may load. By placing ```ng-view``` in ```index.html``` we are able to have a shared navigation bar without sacrificing the ability to load dynamic content. Finally we make use of AngularJS’s ```$routeParams``` service to pass parameters in the url. This allows us to send information from one view to another. 
 
 #####Views/Controllers
 All of the views have a navigation bar at the top allowing the user to easily switch between our pillars, about page, landing home page, and our splash page. These pages are all accessible no matter what page the user is on.
