@@ -43,7 +43,7 @@ The first step we took was to mine the data. All of our data was pulled from the
   ]
 }
 ```
-In order to collect data on players we searched by the player name. We used [NFL player endpoint](http://nflarrest.com/api/v1/player/search/). To get the last arrest date, we searched to JSON we created above, then compared arrest dates for a specific player. 
+In order to retrieve information about players, we looped through every team, collecting data about every player on that team. We used [this](http://nflarrest.com/api/v1/player/search/)endpoint. This ensured that we did not miss a player. One issue we ran into was determining a player's current team, since some players have played for many teams. To solve this issue we used the players crimes array in the ```crimes.JSON``` above. The crime with the most recent date, told us which team a player last played for. Below is an example from our ```players.JSON```
 
 ```
 {
