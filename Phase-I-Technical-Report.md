@@ -77,51 +77,47 @@ For our project we had to decide whether to use AngularJS or Flask to render tem
 used Flask’s ```send_file() ``` method to load ```index.html```. Once Flask renders the initial page, AngularJS takes over. AngularJS allows us to create single page applications. We use the ```ng-view``` directive as a container to hold all the views a user may load. By placing ```ng-view``` in ```index.html``` we are able to have a shared navigation bar without sacrificing the ability to load dynamic content. Finally we make use of AngularJS’s ```$routeParams``` service to pass parameters in the url. This allows us to send information from one view to another. 
 
 #####Views/Controllers
-All of the views have a navigation bar at the top allowing the user to easily switch between our pillars, about page, landing home page, and our splash page. These pages are all accessible no matter what page the user is on.
-     
-**Players View ```players.html```   
+All of the views have a navigation bar at the top allowing the user to easily switch between our pillars, about page, landing home page, and our splash page. These pages are all accessible no matter what page the user is on.   
+__In mobile/small screen__: the nav menu become the three line symbol in top right corner and link to splash page available on the upper left as **'NFL Crime Stats'**   
+
+\*\*All the views marked use controllers that are located in the ```Controller.js``` file. The Splash and About pages did not need information dynamically rendered and so they do not use controllers.
+   
+\*\*Players View ```players.html```   
 The purpose of the Players page is to display all of the players that have committed since 2000. The table by default shows the first 10 entries, but can change to increments of 25, 50, or 100 entries per page. There are rows of players and each have columns listing **Name**, **Team**, **Position**, **Arrest**, **Last Arrests**. All of the columns are searchable using the search bar located at the top of the table. For example, one could search "MIN" (Minnesota) and all players that have committed a crime that are on team MIN will be displayed. The Player and team name are clickable and will take you to the respective pages.
-
-**Single Player View ```single_player.html```   
+   
+\*\*Single Player View ```single_player.html```   
 The purpose of the single player view page is to present the data on one specific NFL player that has committed a crime. The player's name is the title and their team logo is their picture. There are the columns listed in the Players View under the title as well. The player's crime information is displayed in a table format with the rows as the crimes and the columns listing the crime **category**, **date**, **encounter**, **description**, and **outcome**. All of the columns are searchable using the search bar located at the top of the table. For example, one could search "pleaded guilty" and the table would dynamically filter all the players whose outcome was that they pleaded guilty. The crime category is clickable and links to the Single Crime View.
-
+   
 About View ```about.html```   
-
-**Crimes View ```crimes.html```   
-The purpose of the Crimes page is to display all of the types of crimes that have been committed by NFL players since 2000. The table by default shows the first 10 entries, but can change to increments of 25, 50, or 100 entries per page. There are rows of players and each have columns listing their **name**, their crime **category**, **position**, *date** of the crime, **encounter**, **description**, and **outcome**. These columns are all searchable by the search bar located at the top of the table. For example, one could search "Theft" and the NFL players whose crime was 
-Crimes --list
-Sorted by name
-Columns:
-Name
-Category
-Position
-Date
-Encounter
-Description
-Outcome
-Clickable: name or crime category
-
-**Single Crime View```single_crime.html```   
-
-**Teams Views ```teams.html```   
-
-**Single Team View ```single_team.html```   
-
+The purpose of the about page is to display our team information. Each team member has a picture, their name, a short bio, a description of their responsibilities, the number of git commits, the number of git issues, and the number of unit tests created.
+   
+\*\*Crimes View ```crimes.html```   
+The purpose of the Crimes page is to display all of the types of crimes that have been committed by NFL players since 2000. The table by default shows the first 10 entries, but can change to increments of 25, 50, or 100 entries per page. There are rows of players and each have columns listing their **name**, their crime **category**, **position**, *date** of the crime, **encounter**, **description**, and **outcome**. These columns are all searchable by the search bar located at the top of the table. For example, one could search "Theft" and the NFL players who have been involved in a theft will be listed. The player's name and crime category are clickable and will redirect to their repective pages.
+   
+\*\*Single Crime View```single_crime.html```   
+The purpose of the single crime view page is to present the data on all of the players and their crime that fits the category. The crime category is the title and there is a prisoner guy underneath. There is a table with rows of players who have committed the crime specified and the columns listing the player **name**, **team**, **position**, **date**, **encounter**, **description**, **outcome**. All of the columns are searchable using the search bar located at the top of the table. For example, one could search "Charged" and the table would dynamically filter all the players whose encounter was that they were charged with the crime. The player name and team name are clickable and link to the respective pages.
+   
+\*\*Teams Views ```teams.html```   
+The purpose of the Teams page is to display all of the teams with players that have committed crimes since 2000. The table by defualt shows the first 10 entries, but can change to increments of 25, 50, or 100 entries per page, There are row of teams and each have columns listing the team's **name**, **city**, **state**, **mascot**, **division**, and number of **championships**. These columns are all searchable by the search bar located at the top of the table. For example, one could search "NFC" and all of the teams in the NFC Division would be listed. Each team name is clickable and redirects to the specific team's page.
+   
+\*\*Single Team View ```single_team.html```   
+   
 Splash View ```splash.html```   
 The purpose of the splash page is to have a landing page that is appealing and helps the user navigate to the rest of the site easily. There is an image of football players of various teams standing together. Under is our title, "NFL Crime Stats" with the subtitle, "The stats they don't show you in the game". The nav bar is visible at the top of the screen at all times.
-__In mobile/small screen__: menu become three line symbol in top right corner and link to splash page available on the upper left as **'NFL Crime Stats'**
-
-
-**These views controllers are located in the ```Controller.js``` file. The ones without this annotation did not need controllers since there was no dynamic data behind the page needed to be rendered.
-
+   
+   
 ####Bootstrap
 
+   
+   
 ####JQuery Data table
 
 ###Back-end
 
 ####Flask
 
+---   
+---   
 ####Docker
 
 
