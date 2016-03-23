@@ -27,7 +27,8 @@ In order to collect data on players we searched by the player name. We used [NFL
 ```
 
 ###RESTful API
-Our API is documented in depth [here](http://docs.nflarrests.apiary.io/#reference). We divided our API to serve each of our 3 pillars of content: Players, Crimes, and Teams. (Link these to model page) Each pillar has two endpoints. One endpoint serves a JSON that hold all the tuples for a pillar. The other endpoint allows the user of the API to search each of our 
+
+Our API is documented in depth [here](http://docs.nflarrests.apiary.io/#reference). We divided our API to serve each of our three pillars of content: Players, Crimes, and Teams. Each pillar has two endpoints. One endpoint serves a JSON that contains all the tuples for a pillar. The other endpoint allows the user of the API to restrict the tuples in the JSON based on the tuple’s name attribute. In addition to the two common endpoints, Crimes has two additional endpoints. They allow a user to group crimes by player name and team name. Below is a quick overview of our API.
 
 | API Call                         | Returns                          |
 |:---------------------------------|:----------------------------------------|
