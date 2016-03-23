@@ -9,13 +9,38 @@ View our page [here](http://nflarrests.me/#/).
 ##Design
 
 ###Data Scraping
-The first step we took was to mine the data. All of our data was pulled from the [NFL Arrest API's](http://nflarrest.com/api/) endpoints. Data was collected into two JSONs, one representing Players, one representing Crimes. In order to collect data on crimes we searched all the crimes that were related to a specific team. We used this [NFL Team Arrest endpoint](http://nflarrest.com/api/v1/team/arrests/). We added the player’s name as the key to the JSON. The value is an array of objects that represent the crimes that player has committed. 
+The first step we took was to mine the data. All of our data was pulled from the [NFL Arrest API's](http://nflarrest.com/api/) endpoints. Data was collected into two JSONs, one representing Players, one representing Crimes. In order to collect all the crime records we aggregated the crime records related to each individual NFL team. We used this [endpoint](http://nflarrest.com/api/v1/team/arrests/). We used the player’s name as the key in the JSON. The value is an array of objects, where each object contains information about a crime that player has committed. Below is an example from our ```crimes.JSON``` file.
 ```
 {
-    "Lance Louis":{"Last_Arrest": "2009-10-13","id": 318,"Name": "Lance Louis","Pos": "OT","First_Name": "Lance","Team": "CHI","Last_Name": "Louis","Num_Arrests": "1"},
-    "Jeremy Newberry":{"Last_Arrest": "2002-05-24","id": 31,"Name": "Jeremy Newberry","Pos": "C","First_Name": "Jeremy","Team": "SF","Last_Name": "Newberry","Num_Arrests": "1"},
-    "Jammal Brown":{"Last_Arrest": "2006-06-22","id": 445,"Name": "Jammal Brown","Pos": "OT","First_Name": "Jammal","Team": "NO","Last_Name": "Brown","Num_Arrests": "1"}
-    ...
+  "Ricky Williams": [
+    {
+      "Category": "License",
+      "Encounter": "Cited",
+      "Date": "2002-06-18",
+      "Description": "Pulled over in Fort Lauderdale, accused of acting incoherently and driving his Hummer with expired tags, no license or proof of insurance. Handcuffed and ticketed.",
+      "Outcome": "Guilty on traffic tickets.",
+      "Team": "MIA",
+      "Position": "RB"
+    },
+    {
+      "Category": "Reckless driving",
+      "Encounter": "Arrested",
+      "Date": "2002-02-24",
+      "Description": "Pulled over, arrested and accused of driving 126 mph on Interstate 10 in Louisiana.",
+      "Outcome": "Pleaded to a reduced charge of speeding, $500 fine.",
+      "Team": "MIA",
+      "Position": "RB"
+    },
+    {
+      "Category": "Failure to appear",
+      "Encounter": "Arrested",
+      "Date": "2000-02-21",
+      "Description": "Pulled over in Austin, Texas, accused of improperly signaling lane change, failure to appear in court for previous traffic incidents.",
+      "Outcome": "Guilty, pleaded $429 in fines.",
+      "Team": "NO",
+      "Position": "RB"
+    }
+  ]
 }
 ```
 In order to collect data on players we searched by the player name. We used [NFL player endpoint](http://nflarrest.com/api/v1/player/search/). To get the last arrest date, we searched to JSON we created above, then compared arrest dates for a specific player. 
