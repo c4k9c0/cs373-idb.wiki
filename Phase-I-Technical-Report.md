@@ -118,13 +118,11 @@ We used this tool to render our tables for our Players, Teams, and Crimes pages.
 ####Flask
 Flask was used exclusively to render our index.html file. Instead of using Docker to run our project locally, we used Flask. If you execute ```app.py``` an instance of our site is displayed at ```127.0.0.0:5000```.
 
-####
-Models
+####Models
 
 We divided our data into three models for this project: Team, Player, and Crime. Below is a brief description of each of our models.
 
-#####
-Player
+#####Player
 
 Our player model is used to store information about a NFL player, past and present. Below is a description of the fields player holds.
 
@@ -136,8 +134,7 @@ Our player model is used to store information about a NFL player, past and prese
 | Arrests           | The number of times a player has been arrested|
 | Last Arrest  | The data of the players last arrest|
 
-#####
-Crime
+#####Crime
 
 Our crime model is used to store information about the crimes NFL players commit. Below is a description of the fields crime holds.
 
@@ -151,8 +148,7 @@ Our crime model is used to store information about the crimes NFL players commit
 | Description  | A more detailed account of the players encouter with police|
 | Outcome  | The result of the player being arrested|
 
-#####
-Team
+#####Team
 
 Our team model is used to store information about NFL teams. Below is a description of the fields team holds.
 
