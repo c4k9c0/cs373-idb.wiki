@@ -118,6 +118,53 @@ We used this tool to render our tables for our Players, Teams, and Crimes pages.
 ####Flask
 Flask was used exclusively to render our index.html file. Instead of using Docker to run our project locally, we used Flask. If you execute ```app.py``` an instance of our site is displayed at ```127.0.0.0:5000```.
 
+####
+Models
+
+We divided our data into three models for this project: Team, Player, and Crime. Below is a brief description of each of our models.
+
+#####
+Player
+
+Our player model is used to store information about a NFL player, past and present. Below is a description of the fields player holds.
+
+| Field                            | Description                          |
+|:---------------------------------|:----------------------------------------|
+| Name                            | The players first and last name|
+| Team                  | The last team a player played for|
+| Position                          | The position a player plays|
+| Arrests           | The number of times a player has been arrested|
+| Last Arrest  | The data of the players last arrest|
+
+#####
+Crime
+
+Our crime model is used to store information about the crimes NFL players commit. Below is a description of the fields crime holds.
+
+| Field                            | Description                          |
+|:---------------------------------|:----------------------------------------|
+| Name                            | The name of the player who committed the crime|
+| Category                  | The name of the crime committed|
+| Position                          | The position of the player who committed the crime|
+| Date           | The date the player was arrested for the crime|
+| Encounter  | The result the players encounter with police|
+| Description  | A more detailed account of the players encouter with police|
+| Outcome  | The result of the player being arrested|
+
+#####
+Team
+
+Our team model is used to store information about NFL teams. Below is a description of the fields team holds.
+
+| Field                            | Description                          |
+|:---------------------------------|:----------------------------------------|
+| Name                            | The team's abbreviation|
+| City                  | The city the team plays in|
+| State                          | The state the team plays in|
+| Mascot           | The symbol used to represent the team|
+| Division  | The conference the team plays in|
+| Championships  | The number of Superbowls won|
+
 ####Docker
 ######Setting up the Rackspace server
 We are using Carina by Rackspace to host our containerized python application. The process was simple as we spun up a Docker Swarm cluster via the Carina UI and then download the cluster's credentials. The following commands are given assuming you're in a Linux environment.
