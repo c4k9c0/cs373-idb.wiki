@@ -119,7 +119,6 @@ We used this tool to render our tables for our Players, Teams, and Crimes pages.
 Flask was used exclusively to render our index.html file. Instead of using Docker to run our project locally, we used Flask. If you execute ```app.py``` an instance of our site is displayed at ```127.0.0.0:5000```.
 
 ####Docker
-#####Hosting
 ######Setting up the Rackspace server
 We are using Carina by Rackspace to host our containerized python application. The process was simple as we spun up a Docker Swarm cluster via the Carina UI and then download the cluster's credentials. The following commands are given assuming you're in a linux environment.
 
