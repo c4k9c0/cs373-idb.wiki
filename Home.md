@@ -1,4 +1,4 @@
-# 4th To Life Project Details
+# 4th To Life Team Members
 Jena Cameron, Charlie Cox, Hunter DeGroot, Andy Medina, Gabriel Moriera
 
 ## Introduction
