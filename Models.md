@@ -1,6 +1,6 @@
 We divided our data into three models for this project: Team, Player, and Crime. Below is a brief description of each of our models and our UML diagram.
 
-![UML](https://github.com/c4k9c0/cs373-idb/blob/master/UML.pdf)
+![UML](https://github.com/c4k9c0/cs373-idb/blob/master/UML.png)
 
 #####Player
 
