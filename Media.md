@@ -1,1 +1,9 @@
-Welcome to the cs373-idb wiki!
+####NFL Team Logos
+[Sports Logos](http://www.sportslogos.net/teams/list_by_league/7)
+####Chart Graphics
+[High Charts](Highcharts.com) is an open source pie graph that we use to display crime count metrics for each team. Like the JQuery Data Table, this chart is dynamic and has a graphdata property. You must format the data to be a dictionary with each category as a key. The values must be a dictionary with a name and a 'Y' value that is used to size each piece of the pie. Properties like colors, data labels, and legend properties are just some of the many options High Charts offers in the High Charts pie graph. This pie graph doesn’t affect the compatibility or functionality of the
+bootstrap scaling. The pie graph also transitions well to the mobile platform, and the pie graph’s appearance does not differ from the desktop version.
+####Bootstrap
+We used Bootstrap's framework to effectively layout our site's content and to make the content beautiful. We used the ```Jumbotron``` CSS class as well as Bootstrap's grid system. An example of the grid system can be found on the about page.
+####JQuery Data table
+We used this tool to render our tables for our Players, Teams, and Crimes pages. JQuery Data Table is an easy-to-use, dynamic table that is responsive to desktop and mobile. You feed the table’s data property with an array of arrays containing the data for each row and the table is automatically made. You can also define column properties to create links out of each member of the column or make the column sortable. The table comes with sorting, filtering, and view features. The data table works great with the bootstrap design and doesn’t interfere with the mobile compatibility or scaling.
