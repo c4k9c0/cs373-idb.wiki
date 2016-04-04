@@ -10,3 +10,5 @@ Our API is documented in depth [here](http://docs.nflarrests.apiary.io/#referenc
 | /crimes/team/**team_name**       | JSON that contains all the players and their crimes for a **team_name**| 
 | /players                         | JSON listing every player in the NFL who has committed a crime since 2000|
 | /players/**name**                | JSON that contains information about a player that matches **name**|
+
+The API is implemented in ```idb.py```, using Flask. For each API endpoint we set a route on the app object. We then query our database for the appropriate model. Every relationship is query lazily meaning that the parent model is not queried until it is accessed.
