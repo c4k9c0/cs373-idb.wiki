@@ -14,4 +14,4 @@ With a clean database, we are now ready to insert rows. Teams are read from the 
 
 ####Putting it All Together
 
-Earlier we created a Manager object. In ```idb.py``` we create a manager command called ```create_db```. This command calls ```create_nfl_db()```. Because ```create_db``` is a manager command, we can call it from the terminal. We use ```create_db``` when we want to deploy our database to Carina by typing ```docker-compose --file docker-compose-prod.yml run -d --rm --no-deps app python idb.py create_db```.
+Earlier we created a Manager object. In ```idb.py``` we create a manager command called ```create_db```. This command calls ```create_nfl_db()```. Because ```create_db``` is a manager command, we can call it from the terminal.
