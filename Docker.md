@@ -59,7 +59,7 @@ killing the old app before running it or initializing a database.
 
 Because we use a Manager, we are able to run functions from bash. The reason we have to run functions from the outside is because when the docker containers are spinning up, the initialization could happen before the MySQL container is finished spinning up. That would cause an error.
 After the containers have started, open up another terminal and run
-```docker-compose run -d --rm --no-deps app python app.py create_db```
+```docker-compose run -d --rm --no-deps app python app.py create_db```,
 that will create the database.
 
 The ```-d``` flag means to detach and run the container in the background. If there are prints in the function you are calling you may want to remove the flag. 
