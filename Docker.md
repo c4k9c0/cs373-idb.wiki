@@ -64,5 +64,7 @@ that will create the database.
 
 The ```-d``` flag means to detach and run the container in the background. If there are prints in the function you are calling you may want to remove the flag. 
 
+The data is stored in a 
+
 make it visible by connecting to port 80x
 ```$ docker port pythonwebapp_lb 80```
