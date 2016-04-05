@@ -48,7 +48,7 @@ $ for image in "${images[@]}" ; do
   done
 ```
 
-Finally run the application 
+Run the application 
 ```
 $ docker-compose up
 ```
@@ -66,5 +66,5 @@ The ```-d``` flag means to detach and run the container in the background. If th
 
 The data is stored in a Data Volume Container (DVC) called ```pythonwebapp_db_data``` is a container that houses a volume and stores data in a persistent way. These volumes can be shared with other containers and are usually used as a centralized data store across multiple containers on the same Docker host.
 
-make it visible by connecting to port 80x
+Finally, make it visible by connecting to port 80
 ```$ docker port pythonwebapp_lb 80```
