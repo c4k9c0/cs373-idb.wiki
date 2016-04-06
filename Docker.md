@@ -64,7 +64,7 @@ that will create the database.
 
 The ```-d``` flag means to detach and run the container in the background. If there are prints in the function you are calling you may want to remove the flag. 
 
-The data is stored in a Data Volume Container (DVC) called ```pythonwebapp_db_data``` is a container that houses a volume and stores data in a persistent way. These volumes can be shared with other containers and are usually used as a centralized data store across multiple containers on the same Docker host.
+The data is stored in a Data Volume Container (DVC) called ```pythonwebapp_db_data``` which is a container that houses a volume and stores data in a persistent way. These volumes can be shared with other containers and are usually used as a centralized data store across multiple containers on the same Docker host.
 
 Finally, make it visible by connecting to port 80
 ```$ docker port pythonwebapp_lb 80```
