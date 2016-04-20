@@ -30,4 +30,4 @@ Flask's job is to get data from MySQL, format it in a readable JSON and return t
 }
 ```
 
-Once the results json is created, it is ready to be filled with search results. 
+Once the results json is created, it is ready to be filled with search results. The first step in populating the results JSON is to query every record of every model. These records are placed into the ```player_result```, ```teams_result```, and ```crimes_result``` arrays. Search is then broken into three functions, ```search_crimes()```, ```search_players()```, and ```search_teams()```. Each of these functions takes in an array (discussed above), the ```term``` array, and the results JSON. 
