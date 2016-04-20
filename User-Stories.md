@@ -4,6 +4,12 @@
 
 As a user of nflarrests.me, I expect a search bar to be readily displayed. I expect the search bar to be one every page. I want the search bar to look good on mobile.
 
+|:---------------------------------|:----------------------------------------|
+| Assumptions                      | None									 |
+| Estimation                       | 1						     			 |
+| Time To Implement:               | 1 hour 				     			 |
+
+
 Assumptions: None
 Estimation : 1
 Time To Implement: 1 hour
