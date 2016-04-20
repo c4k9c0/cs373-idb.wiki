@@ -1,9 +1,8 @@
-1,2,3,5,8
-
 ####USER STORY NUMBER 1
 
 As a user of nflarrests.me, I expect a search bar to be readily displayed. I expect the search bar to be one every page. I want the search bar to look good on mobile.
 
+| Field                            | Description                          |
 |:---------------------------------|:----------------------------------------|
 | Assumptions                      | None									 |
 | Estimation                       | 1						     			 |
