@@ -62,31 +62,38 @@ As a user of the search feature, I want my results to be formatted cleanly. I wo
 
 As a user of the search feature, I want to be able to click on a result and be taken to the page that corresponds to the model.
 
-Assumptions: The data is already displayed nicely on the page. The modal is opened by searching a term.
-Estimation : 1
-Time To Implement: 1 hour
+| Discussion                       | Description                          |
+|:---------------------------------|:----------------------------------------|
+| Assumptions                      | The data is already displayed nicely on the page. The modal is opened by searching a term.									 |
+| Estimation                       | 1						     			 |
+| Time To Implement:               | 1 hour 				     			 |
 
 ####USER STORY NUMBER 8
 
 As a user of the search feature, once I search, I want to see what part of my search keywords caused the record to be returned. The keywords should be bolded.
 
-Assumptions: The data is already displayed nicely on the page.
-Estimation : 3
-Time To Implement: 2 hours
+| Discussion                       | Description                          |
+|:---------------------------------|:----------------------------------------|
+| Assumptions                      | The data is already displayed nicely on the page.									 |
+| Estimation                       | 3						     			 |
+| Time To Implement:               | 2 hours 				     			 |
 
 ####USER STORY NUMBER 9
 
 As a user of the search feature, when I see my results I also want to see the word(s) I typed in. The original words should be displayed at the top of the results page.
 
-Assumptions: None
-Estimation : 1
-Time To Implement: .5 hour
+| Discussion                       | Description                          |
+|:---------------------------------|:----------------------------------------|
+| Assumptions                      | None								 |
+| Estimation                       | 1					     			 |
+| Time To Implement:               | .5 hours 				     			 |
 
 ####USER STORY NUMBER 10
 
 As a user of the search feature, when I am done looking at the results I expect to be able to get out of the search feature. Also if I click on a result, I no longer want to see the search results.
 
-Assumptions: The modal is currently open and the search results are visible.
-Estimation : 2
-Time To Implement: 1 hour
-
+| Discussion                       | Description                          |
+|:---------------------------------|:----------------------------------------|
+| Assumptions                      | The modal is currently open and the search results are visible.								 |
+| Estimation                       | 2					     			 |
+| Time To Implement:               | 1 hour 				     			 |
