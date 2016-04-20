@@ -12,5 +12,22 @@ The first thing ```ModalInstanceCtrl``` does is make a call to the ```Search``` 
 
 ####Flask
 
-Flask's job is to get data from MySQL, format it in a readable JSON and return the data to angular. 
+Flask's job is to get data from MySQL, format it in a readable JSON and return the data to angular. In order to do this we set up a Flask route named ```search``` that takes in a search phrase named ```term```. ```term``` is then broken into words by calling python's ```split``` method. A results JSON is then created. The JSON takes the form of the JSON below.
 
+```
+{
+	'AND' : {
+		'players' : {},
+		'teams'   : {},
+		'crimes'  : {}
+	}, 
+
+	'OR' : {
+		'players' : {},
+		'teams'   : {},
+		'crimes'  : {}
+	}
+}
+```
+
+Once the results json is created, it is ready to be filled with search results. 
