@@ -1,6 +1,6 @@
 ####USER STORY NUMBER 1
 
-As a user of nflarrests.me, I expect a search bar to be readily displayed. I expect the search bar to be one every page. I want the search bar to look good on mobile.
+As a user of nflarrests.me, I expect a search bar to be readily displayed. I expect the search bar to be on every page. I want the search bar to be mobile responsive.
 
 | Discussion                       | Description                          |
 |:---------------------------------|:----------------------------------------|
@@ -24,7 +24,7 @@ As a user of the search feature, I want to be able to search by single words. I 
 
 | Discussion                       | Description                          |
 |:---------------------------------|:----------------------------------------|
-| Assumptions                      | When I search a term, a modal dialog renders. In whatever controller I am usingI have access to the search term.									 |
+| Assumptions                      | When I search a term, a modal dialog renders. In whatever controller I am using I have access to the search term.									 |
 | Estimation                       | 5						     			 |
 | Time To Implement:               | 3 hours 				     			 |
 
@@ -44,7 +44,7 @@ As a user of the search feature, I want to be able to search by multiple words. 
 
 | Discussion                       | Description                          |
 |:---------------------------------|:----------------------------------------|
-| Assumptions                      | I can already search by multiple words, anded together.									 |
+| Assumptions                      | I can already search by multiple words.									 |
 | Estimation                       | 1						     			 |
 | Time To Implement:               | 1 hour 				     			 |
 
@@ -60,7 +60,7 @@ As a user of the search feature, I want my results to be formatted cleanly. I wo
 
 ####USER STORY NUMBER 7
 
-As a user of the search feature, I want to be able to click on a result and be taken to the page that corresponds to the model.
+As a user of the search feature, I want to be able to click on a result and be taken to the page that corresponds to that model.
 
 | Discussion                       | Description                          |
 |:---------------------------------|:----------------------------------------|
@@ -90,7 +90,7 @@ As a user of the search feature, when I see my results I also want to see the wo
 
 ####USER STORY NUMBER 10
 
-As a user of the search feature, when I am done looking at the results I expect to be able to get out of the search feature. Also if I click on a result, I no longer want to see the search results.
+As a user of the search feature, when I am done looking at the results I expect to be able to get out of the search modal. Also if I click on a result, I no longer want to see the search modal.
 
 | Discussion                       | Description                          |
 |:---------------------------------|:----------------------------------------|
